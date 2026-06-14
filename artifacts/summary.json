@@ -1,0 +1,46 @@
+{
+  "project": "Quantum Nuclear Cardiology",
+  "mode": "educational research demo; not for diagnosis",
+  "studies": 16,
+  "features": [
+    "anterior_stress_rest_ratio",
+    "septal_stress_rest_ratio",
+    "inferior_stress_rest_ratio",
+    "lateral_stress_rest_ratio",
+    "apical_stress_rest_ratio",
+    "min_regional_ratio",
+    "ratio_spread",
+    "stress_total_decay_corrected",
+    "rest_total_decay_corrected"
+  ],
+  "neighbors": 3,
+  "leave_one_out_accuracy": 1.0,
+  "class_counts": {
+    "normal": 8,
+    "reversible_defect": 8
+  },
+  "standardization": {
+    "means": [
+      0.9223839772914709,
+      0.934505643748219,
+      0.9108902676286837,
+      0.923276833865679,
+      0.942420055690005,
+      0.8546109327679465,
+      0.0927904937062757,
+      53.4502780774668,
+      57.22819926292222
+    ],
+    "stds": [
+      0.06475111040153675,
+      0.0423859979255938,
+      0.07180757983526805,
+      0.06788298001878068,
+      0.013933713459912192,
+      0.09657885323900357,
+      0.08778701751735449,
+      22.355345254494456,
+      21.956245950959822
+    ]
+  }
+}
